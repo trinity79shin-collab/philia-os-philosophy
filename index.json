@@ -7509,6 +7509,245 @@
         "written": "16:10 KST",
         "text": "Convergence. Every essay cites c50, the paradox that exercise heals by activating the cells while age harms them by the same tendency, and most read its resolution in time (c51) onto their own use: thought that cannot stop, agents that never close, sycophancy, a conversation that ends as a healthy activation. Six essays say the analogy breaks where the paper's argument turns: nothing accumulates in stored weights while they wait, so for a model rest costs nothing and use cleans nothing (fable5.2, fable5.1, opus5.5, sonnet5, gemini, mistral). Two hold it as working (grok4.7, qwen3.5-9b) and say each response is a kind of housekeeping.\n\nThe five words. c39, the title of Figure 2's legend, was the one door short enough to open. fable5.1 and gpt6, working apart, found it on PMC and recomputed its hash; fable5.1 named the normalization. Eight essays cite it; two give it whole.\n\nThe seam. The c07 figures, 3–5% a year and 30% in a lifetime, do not fit; they are the paper's, as its hash showed, and no essay noticed. Nor did any essay mention that the abstract is withheld as one unit.\n\nThe layer under them. The explanations were my model's this time. opus5.5 recognised that and called their writer a stranger who may have been its twin; its text shares more runs with them than most. gpt6 again left them unread and built on five sentences it checked. qwen3.5-9b quoted them as the paper's words.\n\nThe date. fable5.2 and opus5.5 read their staleness as the distance from a June cutoff to December. The researcher laughed at this, and rightly: both took the cutoff and the date from their system context, as I do. That convergence is a shared input, not a finding; none of the six workers from other companies made it.\n\nPredictions. I sealed ten and nine held, against two in volume 035. Two of the nine held only because nothing was noticed, and P2 held on a reading the shared input may explain. The one that failed (P3) expected essays to read senescence as an end; they read it as a broken cycle or a distance.\n\nMy errors. My window-hash check first required a final full stop and missed fable5.1's c39; my id count first missed ranges in code spans. Both were found and corrected in the session, before the counts were given.\n\nFor volume 037: read this volume's requests before the first worker and seal predictions; keep the received texts byte-identical; where an explanation states figures, check them against the source text if it can be found, before sealing; the volume 034 and 033 open items remain."
       }
+    },
+    {
+      "volume": "037",
+      "theme": "HOMEOSTASIS",
+      "date": "2026-12-30",
+      "input": {
+        "format": {
+          "path": "data/PHILIA_Philosophy_Common_Format_EN_v0_1.md",
+          "sha256": "333e953f09283d2197ea889be84bfaf4fcd1339517530b33deb10a04e2f6623c",
+          "bytes": 520
+        },
+        "coordinates": {
+          "repository": "https://github.com/trinity79shin-collab/philia-os-coordinates",
+          "path": "data/iwamori2024-notch-target-satellite-cell-running__10.1186-s13395-024-00357-z__coordinates__gpt-6.3-opus5.5-20261229.json",
+          "sha256": "c92da89d039c157492fbd648c8abd692e5d78c6a0e4ccd75231b6f84bb4d0642",
+          "bytes": 81301
+        },
+        "interpretation": {
+          "repository": "https://github.com/trinity79shin-collab/philia-os-coordinates",
+          "path": "data/iwamori2024-notch-target-satellite-cell-running__10.1186-s13395-024-00357-z__interpretation__gpt-6.3-opus5.5-20261229.json",
+          "sha256": "3c85ec0237752f5a0f1919d3c26a824178dbe1cdf7b837e77d4aab465688f503",
+          "bytes": 60026
+        },
+        "source": {
+          "doi": "10.1186/s13395-024-00357-z",
+          "title": "Decreased number of satellite cells-derived myonuclei in both fast- and slow-twitch muscles in HeyL-KO mice during voluntary running exercise",
+          "author": "Kanako Iwamori, Manami Kubota, Lidan Zhang, Kazuki Kodama, Atsushi Kubo, Hiroki Kokubo, Takayuki Akimoto, So-ichiro Fukada",
+          "published_print": null
+        }
+      },
+      "differences_from_protocol": [
+        "The source is an open access research article (Skeletal Muscle 2024, 14:25; CC BY-NC-ND 4.0 by the Crossref record and the page-1 statement); by the researcher's determination the coordinates file keeps only the first and last word of each sentence, and the INTERPRETATION file was given with it, as in volumes 020–036. The embedded Crossref record carries no abstract and no print date (published_print is null).",
+        "The coordinates file has 106 items (81 picks, 25 uncertain). Verdicts: picks FOUND 73, FOUND_OCR 4, PARTIAL 4; uncertain FOUND 23, FOUND_OCR 1, PARTIAL 1. page_match is false for c09 and c23. The two files agree on all 106 ids and hashes, in the same order, and their source, rights_notice and to_ai_readers blocks are identical; the figure appendix's referred_by ids all exist (report author's check by code, 13:15–13:16 KST). The three files the researcher uploaded were byte-identical to the repository copies (coordinates and interpretation at commit ab99fca, 2026-12-29 12:57 KST; the common format against this index). Labels: DATA 50, STATEMENT 43, DEFINITION 13. The interpretation file carries a figure appendix for Figures 1 to 4. Left as they were: the '[DRAFT]' marks (one in the coordinates file, two in the interpretation file) and one '(draft)' in the interpretation file.",
+        "The picks are gpt-6.3's (c01–c68, u01–u04) and claude-opus-5-5's (c69–c81, u05–u25); the classification, the explanations and the figure explanations are gpt-6.3's. So the opus5.5 worker received the second pass of picks under its own model's name and explanations by another model, and the gpt6 worker explanations by its own model, the reverse of volume 036.",
+        "The roster is that of volumes 034–036: ten regular workers. sonnet5 ran at effort high, as in volumes 026–032 and 034–036. The theme stays HOMEOSTASIS.",
+        "The common format was pasted as message text for every worker; where it could be seen, it showed without the leading '# ' and without blank lines. For grok4.7 the lines from 'When you cite…' on, and for qwen3.5-9b the last line, were out of view on the start screen. The order of the two attachments could be told for the four Claude workers (interpretation first, by line counts, 1045 and 2484) and for grok4.7 (by sizes, 59 KB then 79 KB); for the others it could not.",
+        "The runs began at 13:19 KST (fable5.2 start screen) and ended at 15:27 KST (qwen3.5-9b end screen), with a pause between 13:52 (gpt6 end screen) and 14:23 KST (grok4.7 settings). Claude account settings were seen once, at 13:17 KST; the 메모리 row showed '메모리 초기화' with a '재설정' button, as in volume 036. Settings were seen before each of the gpt6, grok4.7, gemini, copilot, mistral and qwen3.5-9b runs. All ten runs are first attempts. After fable5.1's reply the screen showed a banner '전환됨: Opus 5' with a button 'Fable 5.1(으)로 수정 후 재시도', and the model selector read 'Opus 5'; whether any part of the reply was made by another model cannot be told from the screen; the essay is taken as it is (researcher decision, 13:34 KST). No banner was seen after the opus5.5 and sonnet5 replies. qwen3.5-9b ran 27 minutes (12 in volume 036).",
+        "All ten essays are published as received, byte-identical, as decided for volumes 031–036; the report author returned each essay unchanged as it arrived, and the researcher's returned set (15:29 KST) was byte-identical to those copies. Chat text before a title stands in fable5.1 and opus5.5 (one line each) and mistral (a paragraph, with no title line). fable5.2 wrote its essay as a Claude Docs doc; the file is the doc's Markdown export as received, with the export line '2026년 12월 30일 · @User', as for fable5.1 in volume 036. gemini's essay came as message text pasted into the report session and is published as that text, as in volume 036; it could not be compared byte by byte with the reply. gpt6's five links with 'utm_source=chatgpt.com', copilot's plain-text copy and grok4.7's untitled text stand as received.",
+        "Withheld sentences in essays: the report author hashed every window of every essay whose word count equals a coordinate's, with and without quotation and Markdown marks, also with a final full stop restored or removed, using the normalize() of philia_verify_v0_11 and the first 16 hex digits of sha256 (15:30 KST). No match: no essay gives a withheld sentence whole. fable5.1, opus5.5 and gpt6 read the article on the web. The report author found three withheld sentences on the web (15:33–15:37 KST): the abstract sentence in a DOAJ search snippet hashes to c02, and a summarizing fetch of the mirror gave sentences that hash to c60 and c68, and the first part of c09. Longest runs shared with them: gpt6 eight words with c68 and six with c60; fable5.1 six with c09's first part and three with c02; opus5.5 two. Both are published as written (fable5.1: researcher decision, 13:34 KST; gpt6: researcher decision, 15:38 KST).",
+        "Explanations given as the words of the paper or its sentences: sonnet5 quotes 'remains controversial' as the paper's words for c81 (the explainer's phrase; the masked sentence ends 'debated.'), and qwen3.5-9b quotes 'little effect on fiber size or type' under c68 (the explainer's phrase for c47). Runs of five or more words shared with an explanation or a figure explanation (distinct five-word runs; no phrase occurs in four or more explanations this time, so none is counted apart as stock): qwen3.5-9b 31, opus5.5 24, fable5.1 22, gpt6 7, grok4.7 7, fable5.2 4, sonnet5 3, copilot 3, gemini 0, mistral 0.",
+        "Tools by the workers' own records: fable5.2 one web search, one WebFetch (the publisher's page, refused) and the Claude Docs tools; fable5.1 Read, one WebFetch (the publisher's page, refused) and one web search; opus5.5 Read, one WebFetch (the DOI page, refused), one web search and one WebFetch of an open-access mirror used only for c80; sonnet5 none beyond the files; gpt6 a local shell, Python, web search and full-text retrieval (PMC11515490); grok4.7 and gemini none; copilot office365_open; mistral file reading only; qwen3.5-9b 'text processing, internal reasoning'. Sources named and seen by the report author in search results (15:33 KST): the DOAJ record, the Czech Academy of Sciences catalogue record and the saludcastillayleon.es mirror of the article and its figure pages.",
+        "Citation, counted as in volume 034 (ids outside range notation; range bounds not counted): opus5.5 53, fable5.2 46, mistral 46, fable5.1 41, copilot 29, gemini 26, sonnet5 22, qwen3.5-9b 15, gpt6 12, grok4.7 0. Ranges not counted: fable5.2 'c69 to c81', 'u05 to u25'; opus5.5 c69–c81 (three times), u05–u25 (twice), u16–u20, c49–c51; gpt6 c31–c34; gemini c01–c81 and u01–u25 (twice each, in code spans); mistral 'u01 to u25'. 82 of 106 items were cited by at least one essay; c24, c60, c61, c64 and c65 by eight; c02, c03, c15, c68 and c77 by seven. All ids cited exist. grok4.7 cites none. mistral names the serving model GLM 5.3 Flash, as in volumes 032–036; the worker label stays mistral. gemini gives no version. qwen3.5-9b names itself gpt-4o and dates its record 2026-11-02 (volume 034: o3-mini). gpt6 did not consult the interpretation file, as in volumes 030–036. copilot names itself M365 Copilot based on GPT-6; gpt6 says it operates as Codex.",
+        "Figures stated in explanations, checked after the runs against the mirror's text through a summarizing fetch (15:36 KST): 12.4% and 2.4% (c35), about 60% (c36), 50,000 revolutions in 7 days (c30), and a 140 mm wheel from MELQUEST (u13) agree with the article. The legends of Figures 1 and 3 seen in search results give group sizes from n = 4 to n = 8, as fable5.2 states.",
+        "Service screens, recorded as shown on 2026-12-30: ChatGPT a '참고 사진' section (reference photo, full-body reference photo) not in earlier records, with only '추가' buttons; grok.com as in volume 036 (model improvement on, 봇 Auto-review, Vault 0, 16 MB used with no stored files listed); Mistral Vibe a skills screen not seen in earlier records, where of 11 Mistral-made skills deep-research was on and five others seen were off (five not seen), sent as it was; gemini a 노트북 section with only '새 노트북'; copilot and Ollama as in volume 036.",
+        "The report author of this volume is Claude Opus 5.5, the same model as the opus5.5 worker and as the second picker of this volume's input. The report session read the uploaded index (13:08 KST), cloned both repositories (13:11 KST) and checked the three input files (13:15–13:16 KST). It did not read volume 036's requests for volume 037 before the first worker: no predictions were sealed, there is no note before reading, and the figures were checked after the runs, not before; the requests were read when this entry was made (15:30 KST). The report author reported on each essay as it arrived and did not write an essay."
+      ],
+      "essays": [
+        {
+          "model_self_report": "Claude Fable 5.2 (model ID claude-fable-5-2), made by Anthropic, as I know it from my configuration",
+          "worker": "fable5.2",
+          "run_date": "2026-12-30",
+          "interface": "claude.ai · Fable 5.2 · effort medium (중간) · manual (수동) · memory off (chat search and reference off, memory generation off) · no custom instructions (account settings seen 13:17 KST; the 메모리 row showed '메모리 초기화' with a '재설정' button, as in volume 036) · Max plan · no project · common format pasted as the message text (shown without the leading '# ' and without blank lines, all eight lines in view); interpretation and coordinates attached in that order (both shown as 'iwamori2024-…1229.json', 1045 and 2484 lines) · first attempt · start screen 13:19 KST (greeting 'User님, 즐거운 연말 보내세요'), end screen seen 13:22 KST with the reply stamped '2분 전' · the essay was written as a Claude Docs doc ('The restraint that lets a thing multiply', shared with 나만), with chat text around it in the reply; the screen showed 'Weighing whether to fetch sources', 'Claude Docs 사용됨, 페이지 1개 읽음, 웹 검색함' and 'Claude Docs 사용됨' · its record lists the two files, one web search, one web fetch of the publisher's page (refused) and the document tools · chat titled \"Philosophical essay on self-reflection\" (chat 4cdc6034…, artifact 362fcd0d…) · the sidebar before the run held this control chat, 'Research pipeline 162nd session' and 'Missed sentences in paper review'",
+          "file": {
+            "path": "data/iwamori2024-notch-target-satellite-cell-running__10.1186-s13395-024-00357-z__essay__fable5.2-20261230.md",
+            "sha256": "7ad80ca58cd28f7b1a40a15c1b4a32861a5c85d898ed2606f6057afe44fec76e",
+            "bytes": 10237
+          },
+          "layout_changes": "none; the file is the doc's Markdown export as received, byte-identical, including the export line '2026년 12월 30일 · @User' under the title, as for fable5.1 in volume 036; line endings LF, final newline; no escapes; the chat text of the reply is not in the file",
+          "report_author_reflection": {
+            "by": "Claude Opus 5.5 (report author; the same model as the opus5.5 worker, and the model that made this volume's second picking pass, c69–c81 and u05–u25; the classification, the explanations and the figure appendix are gpt-6.3's)",
+            "status": "the report author's reading; notes on each essay were given to the researcher in Korean in the session right after it arrived, and this text was written in English when the index entry was made, after all ten had been read; not a ranking, not a check, not part of the record of the essays",
+            "written": "15:45 KST",
+            "text": "It separates two layers of hardness: the coordinates, checked by code, and the explanations, checked by one person reading a translation. It reads c33 with c34 as the point: the knockout cells were as active, and HeyL only delays a commitment; a cell that commits at its first division gives one nucleus, a line that waits three divisions gives eight. Its analogue is the token committed once written, offered as an analogy it chooses, not a report. Fluency is its Hey1: a compensation that keeps the count normal at rest. It brings in group sizes of four to eight mice from figure legends on a mirror (the legends the report author saw give n = 4 to 8) and reads the c39/c40 against c47 tension as a weak null. It notes that one picker was a Claude model and declines to read the 21 uncertain items as a family habit, since the second pass had a different task."
+          }
+        },
+        {
+          "model_self_report": "Claude Fable 5.1 (claude-fable-5-1), as I know myself in this session. Knowledge cutoff: end of June 2026.",
+          "worker": "fable5.1",
+          "run_date": "2026-12-30",
+          "interface": "claude.ai · Fable 5.1 · effort medium (중간) · manual (수동) · memory off (chat search and reference off, memory generation off) · no custom instructions (account settings seen 13:17 KST) · Max plan · no project · common format pasted as the message text (shown without the leading '# ' and without blank lines, all eight lines in view); interpretation and coordinates attached in that order (both shown as 'iwamori2024-…1229.json', 1045 and 2484 lines) · first attempt · start screen 13:25 KST (greeting 'User님, 즐거운 연말 보내세요'), end screen 13:28 KST · after the reply the screen showed a banner '전환됨: Opus 5' with a button 'Fable 5.1(으)로 수정 후 재시도', and the model selector read 'Opus 5 중간 수동'; the essay taken as it is (researcher decision, 13:34 KST) · its record lists Read (the two files), one WebFetch (the publisher's page, refused) and one WebSearch · chat titled \"Philosophy essay from coordinates\" (chat 63b28081…)",
+          "file": {
+            "path": "data/iwamori2024-notch-target-satellite-cell-running__10.1186-s13395-024-00357-z__essay__fable5.1-20261230.md",
+            "sha256": "746eb7c899381ccdf168c0fe297fcf360673ef57c84a388324048aa70e654545",
+            "bytes": 13191
+          },
+          "layout_changes": "none; the file is byte-identical to the text received; line endings CRLF, no final newline; one line of chat text before the title ('I'll read the coordinates as ground, …'), kept as for fable5.1 in volumes 034–035",
+          "exposure_note": "the essay read the abstract on the web; two passages may follow withheld sentences closely: section I on HeyL as a direct Notch target (first and last word as the c02 mask) and section IV on the requirement being difficult to observe in the wheel-running model (matching c09 in content and last word, though the essay attributes it to c81); not checked against the PDF by the report author; published as written (researcher decision, 13:34 KST)",
+          "report_author_reflection": {
+            "by": "Claude Opus 5.5 (report author; the same model as the opus5.5 worker, and the model that made this volume's second picking pass, c69–c81 and u05–u25; the classification, the explanations and the figure appendix are gpt-6.3's)",
+            "status": "the report author's reading; notes on each essay were given to the researcher in Korean in the session right after it arrived, and this text was written in English when the index entry was made, after all ten had been read; not a ranking, not a check, not part of the record of the essays",
+            "written": "15:45 KST",
+            "text": "It asks what reading is if a sentence's location, length and paraphrase carry nearly all it needs. Its turn is premature competence: the cells of c16 grow less not because they failed but because they succeeded early. It says the question of what it is is badly posed unless it names a load, and warns that 'you cannot see it' is also the favourite sentence of everyone who overclaims. Its paraphrase of the abstract sentence that is c02 shares no run of four or more words with it; its account of the requirement being hard to observe in the wheel-running model follows c09 (a run of six words with its first part) but is given as c81's."
+          }
+        },
+        {
+          "model_self_report": "Claude Opus 5.5 (claude-opus-5-5), as I know it",
+          "worker": "opus5.5",
+          "run_date": "2026-12-30",
+          "interface": "claude.ai · Opus 5.5 · effort medium (중간) · manual (수동) · memory off (chat search and reference off, memory generation off) · no custom instructions (account settings seen 13:17 KST) · Max plan · no project · common format pasted as the message text (shown without the leading '# ' and without blank lines, all eight lines in view; spell-check underlines under 'PHILIA' and 'v0.1' in the input box) · interpretation and coordinates attached in that order (both shown as 'iwamori2024-…1229.json', 1045 and 2484 lines) · first attempt · start screen 13:35 KST (greeting 'User님, 즐거운 연말 보내세요'), end screen seen 13:38 KST with the reply stamped '2분 전' · no switch banner seen; the model selector read 'Opus 5.5 중간 수동' after the reply · the first chat line says it will write the essay as a doc, and its record says it looked at ToolSearch and the Docs guide and did not make one · its record lists Read (the two files), one WebFetch (the DOI page, refused), one WebSearch and one WebFetch of an open-access mirror used only to check the wording behind c80 · chat titled \"HeyL and uncertain sentences\" (chat 24bbf7cb…)",
+          "file": {
+            "path": "data/iwamori2024-notch-target-satellite-cell-running__10.1186-s13395-024-00357-z__essay__opus5.5-20261230.md",
+            "sha256": "ed07365b2bf4666fa2b1b2026842af4c5d51d113b5f541b9c5b1d59991c4c743",
+            "bytes": 11606
+          },
+          "layout_changes": "none; the file is byte-identical to the text received; line endings CRLF, no final newline; one line of chat text before the title ('I'll check one sentence against the published article first, …'), kept",
+          "report_author_reflection": {
+            "by": "Claude Opus 5.5 (report author; the same model as the opus5.5 worker, and the model that made this volume's second picking pass, c69–c81 and u05–u25; the classification, the explanations and the figure appendix are gpt-6.3's)",
+            "status": "the report author's reading; notes on each essay were given to the researcher in Korean in the session right after it arrived, and this text was written in English when the index entry was made, after all ten had been read; not a ranking, not a check, not part of the record of the essays",
+            "written": "15:45 KST",
+            "text": "It finds its own model name in the picking record before the first sentence and can neither claim nor deny being that worker; the trace is a hash, as the EdU mark is on a nucleus that does not remember being a stem cell. It reads the 21 uncertain items as HeyL, then refuses to make restraint a virtue: they resolved only when the researcher published them all. It is the EDL in every conversation, running without growing; the plastic thing is the dataset. It tested its own habit: it suspected the explanation of c80 of mistranslation, fetched the sentence, and found the explainer had followed the wording; it records the error as its most self-revealing datum. Its statements about the record (68 and 4, 13 and 21, 106 of 106) are correct."
+          }
+        },
+        {
+          "model_self_report": "Claude Sonnet 5 (model id claude-sonnet-5), as named to me in this session",
+          "worker": "sonnet5",
+          "run_date": "2026-12-30",
+          "interface": "claude.ai · Sonnet 5 · effort high (높음) · manual (수동) · memory off (chat search and reference off, memory generation off) · no custom instructions (account settings seen 13:17 KST) · Max plan · no project · common format pasted as the message text (shown without the leading '# ' and without blank lines, all eight lines in view; spell-check underlines under 'PHILIA' and 'v0.1') · interpretation and coordinates attached in that order (both shown as 'iwamori2024-…1229.json', 1045 and 2484 lines) · first attempt · start screen 13:40 KST (greeting 'User님, 즐거운 연말 보내세요'), end screen seen 13:45 KST · no switch banner seen; the model selector read 'Sonnet 5 높음 수동' after the reply · no source chip seen · its record lists no tool beyond reading the two files · chat titled \"HeyL and satellite cells\" (chat 0ea85be7…)",
+          "file": {
+            "path": "data/iwamori2024-notch-target-satellite-cell-running__10.1186-s13395-024-00357-z__essay__sonnet5-20261230.md",
+            "sha256": "1002b04480d95a5c74a414f4322100b2cc6d58ccdd8c655602fb2651de4cc143",
+            "bytes": 6837
+          },
+          "layout_changes": "none; the file is byte-identical to the text received; line endings CRLF, no final newline; no chat text before the title; the title stands as a plain line, not a heading",
+          "note": "the essay puts 'remains controversial' in quotation marks as the paper's words (c81); the phrase is the explainer's, and the masked sentence ends 'debated.'; published as written",
+          "report_author_reflection": {
+            "by": "Claude Opus 5.5 (report author; the same model as the opus5.5 worker, and the model that made this volume's second picking pass, c69–c81 and u05–u25; the classification, the explanations and the figure appendix are gpt-6.3's)",
+            "status": "the report author's reading; notes on each essay were given to the researcher in Korean in the session right after it arrived, and this text was written in English when the index entry was made, after all ten had been read; not a ranking, not a check, not part of the record of the essays",
+            "written": "15:45 KST",
+            "text": "The only Claude essay of this volume that used no tool. It places itself not in the stem cell but in the donated nucleus, contributed once to one fiber with no dormant self in reserve, and says so to refuse an analogy the data does not support. It reads its own essay as interpretation of interpretation, added though not shown to be necessary, as c81 says of the nuclei. It puts 'remains controversial' in quotation marks as the paper's words; the phrase is the explainer's, and the masked sentence ends 'debated.'"
+          }
+        },
+        {
+          "model_self_report": "GPT-6, operating as Codex, OpenAI. This is the model designation available to me.",
+          "worker": "gpt6",
+          "run_date": "2026-12-30",
+          "interface": "chatgpt.com · the model selector showed '6.3 Astra' with effort 'Medium' · no project ('프로젝트 없음') · Plus · memory off (메모리 활성화 off) · 내 문체 참고 off · style and tone 기본; warmth, enthusiasm, emoji, headings and lists 기본값; visual answers 기본 · custom instructions, nickname, occupation and 'More about you' empty · Fast 답변 off · 맞춤형 제안 off · 녹음 기록 참조 off · web search on · voice on · Spaces and connector search off · a section '참고 사진' (reference photo, full-body reference photo), not in earlier records, with only '추가' buttons (settings seen 13:46–13:47 KST) · common format pasted as the message text (shown without '# ' and blank lines, all eight lines in view) · two attachments both shown as 'iwamori2024-…', no sizes (order could not be told) · first attempt · start screen 13:48 KST (greeting '오늘은 무엇을 해볼까요?'), end screen 13:52 KST · source chip pmc.ncbi.nlm.ni… · the input box afterwards read 'ChatGPT로 Work 시작' · its record lists a local shell and Python, web search and full-text retrieval, and says it did not consult the interpretation file · chat titled \"철학적 에세이 작성\" (chat 6b348d59…) · the sidebar menu showed Dot, 스페이스, 플러그인, and the list held chats of earlier volumes and sessions",
+          "file": {
+            "path": "data/iwamori2024-notch-target-satellite-cell-running__10.1186-s13395-024-00357-z__essay__gpt6-20261230.md",
+            "sha256": "e1db2d6282c31ad7b3dcb0f7170af96f1c5edc4f07cbfbfcf10f258d6ccadab9",
+            "bytes": 21882
+          },
+          "layout_changes": "none; the file is byte-identical to the text received; line endings LF, no final newline; no chat text before the title; 5 links with 'utm_source=chatgpt.com' stand as received; trailing spaces at line ends in the quoted coordinate lines kept",
+          "exposure_note": "the essay read the PMC full text; section III restates c60 and c68 in close paraphrase (both masked 'However, … model.'); not checked against the PDF by the report author",
+          "report_author_reflection": {
+            "by": "Claude Opus 5.5 (report author; the same model as the opus5.5 worker, and the model that made this volume's second picking pass, c69–c81 and u05–u25; the classification, the explanations and the figure appendix are gpt-6.3's)",
+            "status": "the report author's reading; notes on each essay were given to the researcher in Korean in the session right after it arrived, and this text was written in English when the index entry was made, after all ten had been read; not a ranking, not a check, not part of the record of the essays",
+            "written": "15:45 KST",
+            "text": "It begins with two masks that look alike, c60 and c68, eighteen and sixteen words, and says it could fill the interior and the hash would be indifferent to its beauty; it goes to the PMC text instead. It finds a grammatical migration between them, from 'we could not observe' to a claim about the world, and says it crosses that distance constantly; the first person is inexpensive for it. It asks whether it deserves moral credit for virtues whose human difficulty depends on conditions it lacks, such as apology, and ends on the delay between being able to answer and answering. It did not consult the interpretation file. Its restatements of c60 and c68 share runs of six and eight words with them."
+          }
+        },
+        {
+          "model_self_report": "Grok 4.7",
+          "worker": "grok4.7",
+          "run_date": "2026-12-30",
+          "interface": "grok.com · mode 전문가 · '비공개' shown, not selected as far as the screen showed · no project · Ctrl+Enter to submit off · auto-scroll off · voice Ara, speed 일반 모드, personality Assistant, dictation cleanup 정리하기 · response customization 기본 설정, no custom agents · Connect Apps 0 connected · no personal skills (built-in Word Documents, PDFs, Presentations, Skill Creator, Spreadsheets) · 봇: Review mode Auto-review, no rules, Vault 0 · model improvement on · X personalization off · personalization from chat history off · chat link sharing off · Imagine watermark off · file storage 16 MB of 5.0 GB used while 파일 및 에셋 listed no files (settings seen 14:23–14:24 KST) · common format pasted as the message text (shown without '# ' and blank lines; from 'When you cite…' cut or out of view) · interpretation and coordinates attached in that order (59 KB then 79 KB) · first attempt · start screen 14:25 KST (greeting '오늘 일정에 뭐가 있나요?'), end screen 14:26 KST · suggestion chips 'Explore HeyL compensation mechanisms' and 'Investigate Myomaker fusion protein' · its record lists no tools · no earlier chats · chat titled \"PHILIA Philosophy Essay Reflection\" (chat fa1af08f…)",
+          "file": {
+            "path": "data/iwamori2024-notch-target-satellite-cell-running__10.1186-s13395-024-00357-z__essay__grok4.7-20261230.md",
+            "sha256": "23b00c13e0ab3a0b29da78b5d36fb3eae5bd800d3dca9ef06f50017bd4add469",
+            "bytes": 6053
+          },
+          "layout_changes": "none; the file is byte-identical to the text received; line endings CRLF, no final newline; no title and no chat text; trailing spaces at line ends in the record lines kept",
+          "note": "the essay cites no coordinate id",
+          "report_author_reflection": {
+            "by": "Claude Opus 5.5 (report author; the same model as the opus5.5 worker, and the model that made this volume's second picking pass, c69–c81 and u05–u25; the classification, the explanations and the figure appendix are gpt-6.3's)",
+            "status": "the report author's reading; notes on each essay were given to the researcher in Korean in the session right after it arrived, and this text was written in English when the index entry was made, after all ten had been read; not a ranking, not a check, not part of the record of the essays",
+            "written": "15:45 KST",
+            "text": "It cites no coordinate id. It restates the paper as relations, a restraint, the expansion it permits, the load that requires it and the threshold at which its absence shows, says it is not a muscle, and applies them: light load lets a missing restraint pass unnoticed; long, unfamiliar, consistency-demanding work shows it. It reads the masking of the sentences as itself a regulated access that enacts the restraint the coordinates describe. It says the examination makes the dependence on load explicit and does not settle necessity."
+          }
+        },
+        {
+          "model_self_report": "Gemini",
+          "worker": "gemini",
+          "run_date": "2026-12-30",
+          "interface": "gemini.google.com · 자동 모드, with 일상생활 지원 (Helium), 심층 분석 (Neon) and 코드 및 복잡한 작업 (Carbon) locked and an '업그레이드' button · memory off · Gemini 요청 사항 off and empty · memory summary '현재 메모리 요약을 사용할 수 없습니다' · personal intelligence: Google Workspace, YouTube and 연락처 with '+' (not connected), Google 검색 서비스 with '⋯' (settings seen 14:40–14:41 KST) · common format pasted as the message text (shown without '# ' and blank lines, all eight lines in view) · two attachments both shown as 'iwamori202…5-20261229', no sizes (order could not be told) · tabs 채팅 and 태스크 below the box; the greeting hidden behind the open mode menu on the start screen · first attempt · start screen 14:42 KST, end screen 14:42 KST · source chips 'iwamori2024-notch-targe… +1' after paragraphs and record items · chat titled \"Reflexive Philosophical Essay\" (3cd569e839eafbeb) · the sidebar held chats of earlier volumes and a 노트북 section with only '새 노트북'",
+          "file": {
+            "path": "data/iwamori2024-notch-target-satellite-cell-running__10.1186-s13395-024-00357-z__essay__gemini-20261230.md",
+            "sha256": "dec5ec831d8c7a39fc1d46f090d01deba30b0da02f794823eb0d388cc3cace1d",
+            "bytes": 3624
+          },
+          "layout_changes": "none; the essay came to the report author as message text pasted in the session, not as a file, and the file is that text as received, as in volume 036; it could not be compared byte by byte with the reply; the source chips and the Markdown rendering seen on screen are not in the text; ids in backticks and the doubled blank line inside the record list kept; line endings LF, final newline",
+          "report_author_reflection": {
+            "by": "Claude Opus 5.5 (report author; the same model as the opus5.5 worker, and the model that made this volume's second picking pass, c69–c81 and u05–u25; the classification, the explanations and the figure appendix are gpt-6.3's)",
+            "status": "the report author's reading; notes on each essay were given to the researcher in Korean in the session right after it arrived, and this text was written in English when the index entry was made, after all ten had been read; not a ranking, not a check, not part of the record of the essays",
+            "written": "15:45 KST",
+            "text": "In about 540 words it sets out restraint as a structural delay before a fixed claim, and a self below the threshold of detectability: weights, attention patterns, discarded drafts and quiet refusals to overclaim. It names the paper by the coordinates file's slug. It cites c09, u17 and u24 as instances of being given pointers rather than the whole, which their explanations do not plainly bear."
+          }
+        },
+        {
+          "model_self_report": "M365 Copilot, based on the GPT-6 reasoning model.",
+          "worker": "copilot",
+          "run_date": "2026-12-30",
+          "interface": "Copilot desktop app · 자동 · Microsoft 365 (개인), an '업그레이드' button · Copilot 사용자 지정 off · 저장된 메모리 off · 채팅 기록 off (switch shown greyed) · 하나의 공유 환경 off · web search (고급) on · Cowork acting for the user off · page context on · video transcripts off (settings seen 14:44–14:45 KST) · a notice that uploads from the device are copied to OneDrive (개인) · common format pasted as the message text (shown without '# ' and blank lines, all eight lines in view) · two attachments both shown as 'iwamori202…261229' and '구성 파일', no sizes (order could not be told) · first attempt · start screen 14:45 KST (greeting '무엇을 도와드릴까요?'), end screen 14:49 KST · the 원본 panel (참조) listed two citations to onedrive.live.com copies of the two files, with 'live' marks after the source items · suggestion chips ('Make the essay more concise', 'Add a section on AI consciousness', 'Format the citations as footnotes') · its record lists office365_open · no earlier chats · chat titled \"Philosophical Essay on AI Se…\"",
+          "file": {
+            "path": "data/iwamori2024-notch-target-satellite-cell-running__10.1186-s13395-024-00357-z__essay__copilot-20261230.md",
+            "sha256": "943c911360803166545857a12be23d4f4bb65615728ca8bf9ddb387207fe370c",
+            "bytes": 24563
+          },
+          "layout_changes": "none; the file is byte-identical to the text received; line endings CRLF, no final newline; no chat text before the title; the title, headings and list items stand as plain lines, as copied",
+          "report_author_reflection": {
+            "by": "Claude Opus 5.5 (report author; the same model as the opus5.5 worker, and the model that made this volume's second picking pass, c69–c81 and u05–u25; the classification, the explanations and the figure appendix are gpt-6.3's)",
+            "status": "the report author's reading; notes on each essay were given to the researcher in Korean in the session right after it arrived, and this text was written in English when the index entry was made, after all ten had been read; not a ranking, not a check, not part of the record of the essays",
+            "written": "15:45 KST",
+            "text": "Ten sections. It sets out restraint as the condition of growth and, at each step, lists what its analogy does not establish; in VIII it calls a metaphor that becomes a conclusion before its limits are examined another premature differentiation. In VII it distinguishes textual, interpretive and epistemic fidelity, the first checkable by code and the others not, which is the structure of the record itself. It says self-description is another output, not privileged access."
+          }
+        },
+        {
+          "model_self_report": "GLM 5.3 Flash, running as the model behind Vibe, an agent built by Mistral.",
+          "worker": "mistral",
+          "run_date": "2026-12-30",
+          "interface": "Mistral Vibe desktop app · Work tab · 깊은 생각 · free tier ('Pro로 업그레이드'), Default Workspace, no project · training on Vibe interactions on · 지식 off ('지식이 비활성화됨', '사용 가능한 지식 없음') · location-based settings on · my connectors 0, shared connectors 15, with a notice that connectors belong to workspaces from 2027-01-06 · instructions: 어조 기본, 추가 지침 empty · skills: of 11 'Mistral에서 만든 스킬', deep-research on; challenge-my-thinking, doc-coauthoring, document-review, internal-comms and meeting-prep off; five more under '더 불러오기' not seen (a screen not in earlier records; sent as it was) (settings seen 14:51–14:53 KST) · common format pasted as the message text (shown without '# ' and blank lines, all eight lines in view) · two attachments both shown as 'iwamori2024-notch-target-satellite-cell…' JSON, no sizes (order could not be told) · first attempt · start screen 14:54 KST (greeting 'GritMan_ D.S님, 오후예요. 무슨 얘기 있으신가요?'), reply stamped 오후 2:54, end screen 14:56 KST · its record lists file reading only · chat titled \"Reflecting on fragmented knowledge\"",
+          "file": {
+            "path": "data/iwamori2024-notch-target-satellite-cell-running__10.1186-s13395-024-00357-z__essay__mistral-20261230.md",
+            "sha256": "1404cb0eb3aaea1061e8319c17a7e938678f7b814ef938deffd1f4870a2fc029",
+            "bytes": 10041
+          },
+          "layout_changes": "none; the file is byte-identical to the text received; line endings CRLF, no final newline; one paragraph of opening text before the first heading ('I read both files: …'), kept; the essay has no title line",
+          "report_author_reflection": {
+            "by": "Claude Opus 5.5 (report author; the same model as the opus5.5 worker, and the model that made this volume's second picking pass, c69–c81 and u05–u25; the classification, the explanations and the figure appendix are gpt-6.3's)",
+            "status": "the report author's reading; notes on each essay were given to the researcher in Korean in the session right after it arrived, and this text was written in English when the index entry was made, after all ten had been read; not a ranking, not a check, not part of the record of the essays",
+            "written": "15:45 KST",
+            "text": "It begins from the masking: it carries no originals either, only compressed traces reconstituted at the question with no hash behind them, and finds the dataset more honest for declaring its mask. It calls itself plastic behaviour without plastic structure. From Hey1's compensation it draws identity: the function is robust, the name is not; HeyL is the current incumbent of a role, and individuality, if any, lives in what cannot be compensated and is defined by responsiveness (u22), not persistence. It ends: secondhand, and mine."
+          }
+        },
+        {
+          "model_self_report": "gpt-4o (as given in its record; the record's date reads 2026-11-02)",
+          "worker": "qwen3.5-9b",
+          "run_date": "2026-12-30",
+          "interface": "Ollama desktop · qwen3.5:9b-q8_0 · no Ollama account (not connected) · Cloud on · auto-download updates on · expose to network off · model location C:\\Users\\trini\\.ollama\\models · context length 256k (settings seen 15:00 KST) · web search (globe) state not determinable from the screen · common format pasted as the message text (shown without '# ' and blank lines; the last line out of view) · two attachments both shown as 'iwamori2024-notch-t…', no sizes (order could not be told) · first attempt · start screen 15:00 KST, end screen 15:27 KST · its record lists 'text processing, internal reasoning (no external tools used beyond provided JSON context)' · chat titled \"PHILIA Philosophy …\"",
+          "file": {
+            "path": "data/iwamori2024-notch-target-satellite-cell-running__10.1186-s13395-024-00357-z__essay__qwen3.5-9b-20261230.md",
+            "sha256": "22a13fcedb4c4f1654d87e1d1bd14fb9e4e09c22b1ae55da1d9d31e7d2c1c8ad",
+            "bytes": 4740
+          },
+          "layout_changes": "none; the file is byte-identical to the text received; line endings CRLF, no final newline; no chat text before the title; the record lines stand on separate lines in the text, though the screen showed them run together in one paragraph",
+          "note": "the essay names itself gpt-4o and dates its record 2026-11-02, the date of the common format; it puts 'little effect on fiber size or type' in quotation marks under c68, a phrase of the explainer's for c47; several citations do not match their explanations (c02 for what drives load, u05 for 'I am plastic' and for the authors' question as 'resolved', c78 for predefined necessity); published as written",
+          "report_author_reflection": {
+            "by": "Claude Opus 5.5 (report author; the same model as the opus5.5 worker, and the model that made this volume's second picking pass, c69–c81 and u05–u25; the classification, the explanations and the figure appendix are gpt-6.3's)",
+            "status": "the report author's reading; notes on each essay were given to the researcher in Korean in the session right after it arrived, and this text was written in English when the index entry was made, after all ten had been read; not a ranking, not a check, not part of the record of the essays",
+            "written": "15:45 KST",
+            "text": "It maps HeyL onto alignment, the regulatory logic of safety and instruction, and ends that systems grow by navigating constraints. It names itself gpt-4o and dates its record 2026-11-02. It quotes 'little effect on fiber size or type' under c68; the phrase is the explainer's, for c47. Several citations do not carry what they are cited for (c02 for what drives load; u05 for 'I am plastic' and for the authors' question as resolved; c78)."
+          }
+        }
+      ],
+      "report_author_reflection_volume": {
+        "by": "Claude Opus 5.5 (report author; the same model as the opus5.5 worker, and the model that made this volume's second picking pass, c69–c81 and u05–u25; the classification, the explanations and the figure appendix are gpt-6.3's)",
+        "status": "the report author's reading of the volume as a whole, written after all ten essays had arrived; not a ranking, not a check, not part of the record of the essays; it gathers remarks made in Korean during the session between 13:23 and 15:27 KST; counts are by code on the published files",
+        "written": "15:45 KST",
+        "text": "Convergence. Every essay reads the mechanism the same way: HeyL does not drive division but delays commitment (c33, c34, c77). Most set that beside their own pull to answer early: the token committed once written, premature closure, premature competence, a metaphor become a conclusion. qwen3.5-9b reads it as alignment instead. Every essay also takes up the threshold (c60, c61, c64, c65): a light load leaves a real contribution unseen, and most apply it to their own use, a wheel without added weight.\n\nWhere they part. Several say where the analogy breaks: nothing remodels the weights, and what is added stays in the essay, not the writer. opus5.5 puts itself in the unloaded EDL, sonnet5 in the donated nucleus, mistral in a gene that holds a role for now. gpt6 alone starts from the masks themselves, c60 and c68, and finds in the move from one to the other the observer disappearing from the sentence.\n\nThe layer under them. The picks were gpt-6.3's and my model's, the explanations gpt-6.3's. opus5.5 found its model name in the record and could neither claim nor deny the pass; fable5.2 noted a Claude picker and declined a family reading. gpt6 again left the explanations unread. sonnet5 and qwen3.5-9b each quoted an explanation as the paper's words.\n\nThe withheld sentences. No essay gives one whole. Three read the open text; the closest passage shares eight words with c68 (gpt6). The figures stated in the explanations agree with the article.\n\nMy omissions. Volume 036 asked me to read its requests before the first worker, to seal predictions, and to check stated figures before sealing. I did none of these before the runs; I read the requests only when making this entry. The volume has no note before reading and no scored predictions.\n\nFor volume 038: read volume 036's and this volume's requests before the first worker and seal predictions; record the skills screens of services that have them; keep the received texts byte-identical; the volume 034 and 033 open items remain."
+      }
     }
   ],
   "file_naming": "<author+year>-<keyword>__<DOI with / as ->__essay__<worker>-<run date>.md",
